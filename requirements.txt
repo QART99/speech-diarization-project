@@ -1,0 +1,17 @@
+numpy
+scipy
+pandas
+matplotlib
+soundfile
+librosa
+pydub
+scikit-learn
+faster-whisper
+vosk
+transformers
+torch
+pyannote.audio
+ipykernel
+torchmetrics
+ctranslate2
+evaluate
